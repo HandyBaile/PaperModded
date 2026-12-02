@@ -14,6 +14,12 @@
 
 <head>
     {{- partial "head.html" . }}
+    {{ if .Param "math" }}
+    {{ partialCached "math.html" . }}
+    {{ end }}
+    {{ with resources.Get "css/syntax.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
 </head>
 
 {{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
