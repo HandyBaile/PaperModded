@@ -1,0 +1,19 @@
+.profile-latest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0 0 0.75rem;
+}
+
+.profile-latest-header h3 {
+  margin: 0;
+}
+
+.profile-latest-all {
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+.profile-latest-all:hover {
+  color: var(--primary);
+}

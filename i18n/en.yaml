@@ -31,3 +31,10 @@
 
 - id: code_copied
   translation: "copied!"
+
+- id: latest_post
+  translation: "Latest post"
+- id: all_posts
+  translation: "All posts"
+- id: draft
+  translation: "Draft"

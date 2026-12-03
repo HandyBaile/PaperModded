@@ -31,3 +31,10 @@
 
 - id: code_copied
   translation: "Copié !"
+
+- id: latest_post
+  translation: "Dernier article"
+- id: all_posts
+  translation: "Tous les articles"
+- id: draft
+  translation: "Brouillon"
